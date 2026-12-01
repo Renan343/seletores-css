@@ -2,25 +2,25 @@
 
 ## Comentários do desafio de css no código e também abaixo
 
-## .detalhes p {
-##     font-style: italic;
-## }
-## /* todos os filhos diretos de .detalhes devem ser transformados em italico desde que sejam a tag de paragrafo */
+.detalhes p {
+    font-style: italic;
+}
+/* todos os filhos diretos de .detalhes devem ser transformados em italico desde que sejam a tag de paragrafo */
 
-## .materiais li:last-child {
-##     text-decoration: underline;
-## }
-## /* a ultima criança da classe .materiais que seja um elemento li será sublinhada */
+.materiais li:last-child {
+    text-decoration: underline;
+}
+/* a ultima criança da classe .materiais que seja um elemento li será sublinhada */
 
-## .atividade:not(.destaque) {
-##     border-style: dashed;
-## }
-## /* na classe atividade, todos elementos receberão bordas pontilhadas, desde que não compartilhem da classe destaque */
+.atividade:not(.destaque) {
+    border-style: dashed;
+}
+/* na classe atividade, todos elementos receberão bordas pontilhadas, desde que não compartilhem da classe destaque */
 
-## fieldset p:not(:nth-last-child(2)){
-##     font-size: 16px;
-## }
-## /* dentro de fieldset, todos paragrafos exceto o ultimo (reconhecido como penultimo elemento de fieldset, por isso o 2) terão seu tamanho de fonte alterado para 16 pixels */
+fieldset p:not(:nth-last-child(2)){
+    font-size: 16px;
+}
+/* dentro de fieldset, todos paragrafos exceto o ultimo (reconhecido como penultimo elemento de fieldset, por isso o 2) terão seu tamanho de fonte alterado para 16 pixels */
 
 # Revisão  e entrega
 
