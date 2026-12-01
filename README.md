@@ -1,6 +1,6 @@
 # seletores-css
 
-## Comentários do desafio de css no código e também abaixo
+# Comentários do desafio de css no código e também abaixo
 
 <img width="1129" height="309" alt="{C111B8B7-64D8-499F-802B-BA2F99CC3DA1}" src="https://github.com/user-attachments/assets/656dc717-ffd4-4f31-9ed8-9ac3cbaa82cb" />
 
