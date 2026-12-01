@@ -27,10 +27,9 @@ h1, h2, h3 {
 }
 
 #aviso {
-
-font-weight: bold;
-border-left: 4px solid #925100;
-padding: 8px;
+    font-weight: bold;
+    border-left: 4px solid #925100;
+    padding: 8px;
 }
 
 .atividade.destaque {
@@ -107,3 +106,20 @@ input:checked + span {
 #aviso {
     color: #1d4ed8
 }
+
+.detalhes p {
+    font-style: italic;
+}
+
+.materiais li:last-child {
+    text-decoration: underline;
+}
+
+.atividade:not(.destaque) {
+    border-style: dashed;
+}
+
+fieldset p:not(:nth-last-child(2)){
+    font-size: 16px;
+}
+
