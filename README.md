@@ -1,7 +1,7 @@
 # seletores-css
 # Revisão  e entrega
 
-## 1)  .atividade.destaque seleciona de forma direta as tags que possuem atividades e destaque em seu descritivo de classe, já .atividade .destaque irá selecionar todos os filhos de .atividade que possuem "destaque" em suas classes
+## 1)  .atividade.destaque seleciona de forma direta as tags que possuem "atividades" e "destaque" em seu descritivo de classe, já .atividade .destaque irá selecionar todos os filhos de .atividade que possuem "destaque" em suas classes
 
 ## 2) .atividade p irá selecionar todos os elementos "p" dentro das classes atividade, já .atividade > p irá selecionar apenas crianças diretas de .atividade
 
